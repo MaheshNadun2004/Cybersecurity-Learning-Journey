@@ -246,33 +246,6 @@ By completing this machine, I practised:
 - Finding a lab flag from the Linux terminal.
 - Learning why SSH is safer than Telnet.
 
-## 11. Screenshots
-
-Add your own screenshots from your completed lab to the `images/` folder. Use these suggested filenames:
-
-| Screenshot | Suggested filename |
-|---|---|
-| Nmap scan result | `images/nmap-scan.png` |
-| Telnet login prompt | `images/telnet-login.png` |
-| Successful root access (`whoami`) | `images/root-access.png` |
-| Flag file discovery (hide the flag value) | `images/flag-discovery-redacted.png` |
-
-When the screenshots are added, insert them like this:
-
-```markdown
-![Nmap scan result](images/nmap-scan.png)
-```
-
-Do not use screenshots from another person's write-up as if they were your own results.
-
-## 12. References
-
-- [Hack The Box — Meow](https://app.hackthebox.com/machines/Meow)
-- [Nmap Reference Guide](https://nmap.org/book/man.html)
-- [OpenSSH Manual](https://man.openbsd.org/sshd_config)
-- [Telnet — RFC 854](https://www.rfc-editor.org/rfc/rfc854)
-
----
 
 <div align="center">
 
