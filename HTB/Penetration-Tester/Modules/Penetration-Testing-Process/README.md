@@ -1,5 +1,5 @@
 
-# 1.1 Penetration Testing Process
+# 1. Penetration Testing Process
 
 ## 📜 Module Description
 
