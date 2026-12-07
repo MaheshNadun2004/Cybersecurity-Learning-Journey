@@ -2,6 +2,8 @@
 
 # HTB Meow — Starting Point Write-up
 
+![HTB Meow Completed](https://github.com/MaheshNadun2004/Cybersecurity-Learning-Journey/blob/main/HTB/Machines/Meow/Meom!.png)
+
 ![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-Starting%20Point-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 ![Difficulty](https://img.shields.io/badge/Difficulty-Very%20Easy-brightgreen?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Linux-blue?style=for-the-badge)
