@@ -55,57 +55,7 @@ This repository documents my learning journey through authorized training enviro
 
 ---
 
-## ⭐ Featured Labs
 
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <a href="./HTB/Machines/Meow/"><img src="./HTB/Machines/Meow/Meom!.png" alt="HTB Meow" width="100%"></a><br>
-      <b>🐱 Meow</b><br>
-      Telnet enumeration & access<br>
-      <a href="./HTB/Machines/Meow/README.md">Read Write-up →</a>
-    </td>
-    <td width="33%" align="center">
-      <a href="./HTB/Machines/Fawn/"><img src="./HTB/Machines/Fawn/Fawn!.png" alt="HTB Fawn" width="100%"></a><br>
-      <b>🦌 Fawn</b><br>
-      FTP enumeration & anonymous access<br>
-      <a href="./HTB/Machines/Fawn/README.md">Read Write-up →</a>
-    </td>
-    <td width="33%" align="center">
-      <a href="./HTB/Machines/Dancing/"><img src="./HTB/Machines/Dancing/Screenshot%20.png" alt="HTB Dancing" width="100%"></a><br>
-      <b>💃 Dancing</b><br>
-      SMB enumeration & shares<br>
-      <a href="./HTB/Machines/Dancing/README.md">Read Write-up →</a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🚀 Learning Paths
-
-### 🎯 CPTS — Penetration Tester
-
-<p align="center">
-  <img src="./HTB/Penetration-Tester/cpts-banner.png" alt="HTB CPTS banner" width="72%">
-</p>
-
-Current documented modules:
-
-| # | Module | Status | Notes |
-|:--:|---|:--:|---|
-| 01 | Penetration Testing Process | ✅ Notes available | [Open →](./HTB/Penetration-Tester/Modules/Penetration-Testing-Process/) |
-| 02 | Getting Started with a Pentest Distro | ✅ Notes available | [Open →](./HTB/Penetration-Tester/Modules/Getting%20Started%20with%20a%20Pentest%20Distro/) |
-| 03+ | Additional CPTS modules | 🟡 Learning / upcoming | [Path Index →](./HTB/Penetration-Tester/) |
-
-### 🌐 Web Penetration Tester
-
-| Module | Content | Open |
-|---|---|---|
-| SQLMap Essentials | Complete SQLMap study notes | [Study Notes →](./HTB/Web%20Penetration%20Tester/Module/SQLMap%20Essentials/Getting%20Started/) |
-| SQLMap Practical Cases | POST, Cookie & JSON request examples from authorized labs | [Practical Notes →](./HTB/Web%20Penetration%20Tester/Module/SQLMap%20Essentials/Getting%20Started/Section%204%20%28Running%20SQLMap%20on%20an%20HTTP%20Request%29%20/) |
-
----
 
 ## 🗂️ Repository Map
 
