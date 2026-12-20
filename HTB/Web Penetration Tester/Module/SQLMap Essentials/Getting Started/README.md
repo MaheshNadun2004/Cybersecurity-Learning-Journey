@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Use-Authorized%20Labs-9FEF00?style=for-the-badge" alt="Authorized Labs">
 </p>
 
-# SQLMap – Complete Study Notes
+# SQLMap – Study Notes
 
 > Personal cybersecurity learning notes covering SQLMap, SQL Injection techniques, basic commands, scan options, and output analysis.
 
