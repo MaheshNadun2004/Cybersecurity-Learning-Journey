@@ -587,16 +587,6 @@ permissions, and modern password-storage algorithms.
 
 ------------------------------------------------------------------------
 
-## References
-
--   [OWASP SQL Injection Prevention Cheat
-    Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
--   [OWASP Query Parameterization Cheat
-    Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Query_Parameterization_Cheat_Sheet.html)
--   [OWASP Web Security Testing Guide -- SQL
-    Injection](https://owasp.org/www-project-web-security-testing-guide/)
-
-------------------------------------------------------------------------
 
 *Disclaimer: This document records activity in an authorised HTB Academy
 lab environment. Only conduct security testing on systems for which you
